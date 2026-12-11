@@ -12,4 +12,4 @@ Allow: /
 
 User-agent: *
 Allow: /
-Sitemap: https://rudra496.github.io/science/sitemap.xml
+Sitemap: https://rudrasarker.is-a.dev/science/sitemap.xml
